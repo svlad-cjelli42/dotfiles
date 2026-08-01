@@ -39,3 +39,7 @@ keymap.set("n", "<leader>fc", "<cmd>Telescope grep_string<cr>", { desc = "Find s
 
 -- set jk to escape
 keymap.set("i", "jk", "<Esc>", { noremap = false })
+
+-- gitsigns
+vim.keymap.set("n", "<leader>gp", "<cmd>Gitsigns preview_hunk<CR>", { desc = "Preview Hunk"})
+vim.keymap.set("n", "<leader>gb", "<cdm>Gitsigns toggle_current_line_blame<CR>", { desc = "Get current line blame"})

@@ -34,7 +34,9 @@ vim.pack.add({
     -- navigation between windows
     { src = "https://github.com/christoomey/vim-tmux-navigator" },
     -- file explorer dressing box
-    { src = "https://github.com/stevearc/dressing.nvim"},
+    { src = "https://github.com/stevearc/dressing.nvim" },
+    -- GIT
+    { src = "https://github.com/lewis6991/gitsigns.nvim" },
     -- LSP plugins
     { src = "https://github.com/neovim/nvim-lspconfig" },
     { src = "https://github.com/mason-org/mason.nvim" },
@@ -53,5 +55,6 @@ require("myconfig.plugin.nvim-tree")
 require("myconfig.plugin.telescope")
 require("myconfig.plugin.toggleterm")
 require("myconfig.plugin.which-key")
+require("myconfig.plugin.gitsigns")
 require("myconfig.plugin.lsp.mason") -- mason has to load before lspconfig
 require("myconfig.plugin.lsp.lspconfig")
