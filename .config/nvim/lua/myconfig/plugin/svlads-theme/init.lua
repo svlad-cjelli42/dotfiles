@@ -3,6 +3,9 @@ local M = {};
 
 local colors = {
     bg = "#090c10",
+    --bg = "#121921",
+    --bg = "#000000",
+    --bg = "#1C1C1C",
     khaki_1 = "#BDB76B", --800
     khaki_2 = "#D6CE7C", --600
     khaki_3 = "#F3EA9F", --300
@@ -11,6 +14,7 @@ local colors = {
     red_1 = "#D06666", --800
     red_2 = "#FF7979", --500
     red_3 = "#532E2E",
+    red_4 = "#FF4D4D",
     rose_1 = "#FFA0A0", --500
     palm_1 = "#7FCF78", --500
     sky_1 = "#87CEEB", --500
@@ -24,13 +28,16 @@ local colors = {
     sand_1 = "#E3C394", --400
     sand_2 = "#F9D9AB", --200
     sand_3 = "#FFE0CC",
+    sand_4 = "#FCE9CF",
     slate_1 = "#A3ABB8", --500
     slate_2 = "#69809D",
     slate_3 = "#d4d8de",
+    slate_4 = "#C1CBD7",
     sundown_1 = "#F7997D", --500
     sundown_2 = "#E28E6F", --600
     visual_gray = "#666666",
     olive_1 = "#A1C254", --500
+    olive_2 = "#88a93d",
     stone_1 = "#4D4A42", --900
     stone_2 = "#1E2A38",
     stone_3 = "#D9E6FA",
@@ -38,10 +45,13 @@ local colors = {
     black_2 = "#0E1219",
     yellow_1 = "#F0E68C",
     yellow_2 = "#4D4528",
+    yellow_3 = "#EAE161",
     blue_1 = "#81C0FF",
     blue_2 = "#335668",
     cyan_1 = "#8FD1C7",
     green_1 = "#A3E39A",
+    green_2 = "#6CD35F",
+    sapphire_1 = "#47A3FF",
 }
 
 function M.colorscheme()
@@ -53,7 +63,7 @@ function M.colorscheme()
 
     local set = vim.api.nvim_set_hl
     -- UI
-    set(0, "Normal", { bg = colors.bg, fg = colors.slate_1 })
+    set(0, "Normal", { bg = colors.bg, fg = colors.slate_3 }) --slate_1
     set(0, "Visual", { bg = colors.stone_2, fg = "none" })
     set(0, "Search", { bg = colors.visual_gray, fg = colors.stone_3 })
     set(0, "match", { bg = colors.olive_1, fg = colors.stone_2 })
@@ -82,21 +92,21 @@ function M.colorscheme()
     set(0, "parameter", { fg = colors.palm_1 })
     set(0, "identifier", { fg = colors.sky_1 })
     set(0, "delimiter", { fg = colors.red_1 })
-    set(0, "type", { fg = colors.teal_1 })
+    set(0, "type", { fg = colors.rose_1 }) --teal_1
     set(0, "typedef", { fg = colors.teal_2 })
-    set(0, "string", { fg = colors.slate_3 })
+    set(0, "string", { fg = colors.cyan_1 }) --slate_3
     set(0, "regex", { fg = colors.copper_1 })
     set(0, "builtin_var", { fg = colors.lavender_1 })
     set(0, "builtin_const", { fg = colors.iris_1 })
-    set(0, "constant", { fg = colors.sunset_1 })
+    set(0, "constant", { fg = colors.green_2 }) --sunset_1
     -- control / flow
-    set(0, "func", { fg = colors.sand_1 })
+    set(0, "function", { fg = colors.sapphire_1 }) --sand_1
     set(0, "builtin_func", { fg = colors.sand_2 })
-    set(0, "statement", { fg = colors.khaki_4 })
-    set(0, "conditional", { fg = colors.khaki_1 })
-    set(0, "exception", { fg = colors.red_2 })
-    set(0, "special", { fg = colors.sunset_1 })
-    set(0, "operator", { fg = colors.khaki_5 })
+    set(0, "statement", { fg = colors.sunset_1, bold = true }) --khaki_4
+    set(0, "conditional", { fg = colors.yellow_3, bold = true }) --khali_1
+    set(0, "exception", { fg = colors.red_4 })
+    set(0, "special", { fg = colors.khaki_4 }) --sunset_1
+    set(0, "operator", { fg = colors.sundown_1, italic = true }) --khaki_5
     set(0, "punctuation", { fg = colors.khaki_1 })
     -- connections / info
     set(0, "bracket", { fg = colors.slate_1 })
